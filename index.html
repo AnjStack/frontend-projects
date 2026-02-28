@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vista - Fine Dining Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">Bella Vista</div>
+            <div class="loading-spinner"></div>
+            <p>Preparing your dining experience...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Bella Vista</h2>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials" class="nav-link">Testimonials</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+                <li class="nav-item auth-buttons">
+                    <a href="login.html" class="btn btn-outline">Login</a>
+                </li>
+                <li class="nav-item auth-buttons">
+                    <a href="signup.html" class="btn btn-primary">Sign Up</a>
+                </li>
+            </ul>
+            <div class="nav-extras">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Bella Vista</h1>
+            <p class="hero-subtitle">Experience Fine Dining at Its Best</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Book a Table</a>
+                <a href="#menu" class="btn btn-secondary">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Section -->
+    <section id="food" class="food">
+        <div class="container">
+            <h2 class="section-title">Our Food</h2>
+            <p class="section-subtitle">Discover Local Culinary Delights</p>
+            
+            <!-- Location Search Bar -->
+            <div class="location-search">
+                <div class="search-container">
+                    <div class="search-input-group">
+                        <span class="search-icon">📍</span>
+                        <input type="text" id="location-input" placeholder="Enter your location to find nearby restaurants..." />
+                        <button class="btn btn-primary" id="search-btn">Search</button>
+                    </div>
+                    <div class="location-filters">
+                        <select id="cuisine-filter">
+                            <option value="">All Cuisines</option>
+                            <option value="italian">Italian</option>
+                            <option value="chinese">Chinese</option>
+                            <option value="indian">Indian</option>
+                            <option value="mexican">Mexican</option>
+                            <option value="thai">Thai</option>
+                            <option value="japanese">Japanese</option>
+                        </select>
+                        <select id="price-filter">
+                            <option value="">Any Price</option>
+                            <option value="budget">Budget ($)</option>
+                            <option value="moderate">Moderate ($$)</option>
+                            <option value="expensive">Expensive ($$$)</option>
+                            <option value="fine-dining">Fine Dining ($$$$)</option>
+                        </select>
+                        <select id="distance-filter">
+                            <option value="5">Within 5 km</option>
+                            <option value="10">Within 10 km</option>
+                            <option value="25">Within 25 km</option>
+                            <option value="50">Within 50 km</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Food Categories -->
+            <div class="food-categories">
+                <div class="category-tabs">
+                    <button class="category-tab active" data-category="all">All</button>
+                    <button class="category-tab" data-category="restaurants">Restaurants</button>
+                    <button class="category-tab" data-category="cafes">Cafes</button>
+                    <button class="category-tab" data-category="bars">Bars & Pubs</button>
+                    <button class="category-tab" data-category="delivery">Delivery</button>
+                </div>
+            </div>
+
+            <!-- Food Grid -->
+            <div class="food-grid" id="food-grid">
+                <!-- Restaurant Card 1 -->
+                <div class="food-card" data-category="restaurants" data-cuisine="italian" data-price="expensive">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Restaurant">
+                        <div class="food-badge">Popular</div>
+                        <div class="food-rating">⭐ 4.8</div>
+                    </div>
+                    <div class="food-content">
+                        <h3>Bella Vista Downtown</h3>
+                        <p class="food-cuisine">Italian • Fine Dining</p>
+                        <p class="food-description">Authentic Italian cuisine with a modern twist in the heart of downtown</p>
+                        <div class="food-meta">
+                            <span class="food-distance">2.3 km away</span>
+                            <span class="food-price">$$$</span>
+                            <span class="food-time">30-45 min</span>
+                        </div>
+                        <div class="food-actions">
+                            <button class="btn btn-outline">View Menu</button>
+                            <button class="btn btn-primary">Book Table</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant Card 2 -->
+                <div class="food-card" data-category="cafes" data-cuisine="italian" data-price="moderate">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Cafe">
+                        <div class="food-badge">New</div>
+                        <div class="food-rating">⭐ 4.6</div>
+                    </div>
+                    <div class="food-content">
+                        <h3>Caffe Bella</h3>
+                        <p class="food-cuisine">Cafe • Italian</p>
+                        <p class="food-description">Cozy cafe serving artisanal coffee and fresh pastries</p>
+                        <div class="food-meta">
+                            <span class="food-distance">1.2 km away</span>
+                            <span class="food-price">$$</span>
+                            <span class="food-time">15-20 min</span>
+                        </div>
+                        <div class="food-actions">
+                            <button class="btn btn-outline">View Menu</button>
+                            <button class="btn btn-primary">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant Card 3 -->
+                <div class="food-card" data-category="restaurants" data-cuisine="chinese" data-price="moderate">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1563245592-27d5fe5c9d63?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Restaurant">
+                        <div class="food-rating">⭐ 4.5</div>
+                    </div>
+                    <div class="food-content">
+                        <h3>Dragon Palace</h3>
+                        <p class="food-cuisine">Chinese • Asian Fusion</p>
+                        <p class="food-description">Traditional Chinese dishes with modern fusion elements</p>
+                        <div class="food-meta">
+                            <span class="food-distance">3.8 km away</span>
+                            <span class="food-price">$$</span>
+                            <span class="food-time">25-35 min</span>
+                        </div>
+                        <div class="food-actions">
+                            <button class="btn btn-outline">View Menu</button>
+                            <button class="btn btn-primary">Book Table</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant Card 4 -->
+                <div class="food-card" data-category="delivery" data-cuisine="indian" data-price="budget">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Restaurant">
+                        <div class="food-badge">Fast Delivery</div>
+                        <div class="food-rating">⭐ 4.7</div>
+                    </div>
+                    <div class="food-content">
+                        <h3>Spice Garden</h3>
+                        <p class="food-cuisine">Indian • Vegetarian</p>
+                        <p class="food-description">Authentic Indian vegetarian cuisine with home-style cooking</p>
+                        <div class="food-meta">
+                            <span class="food-distance">4.1 km away</span>
+                            <span class="food-price">$</span>
+                            <span class="food-time">20-30 min</span>
+                        </div>
+                        <div class="food-actions">
+                            <button class="btn btn-outline">View Menu</button>
+                            <button class="btn btn-primary">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant Card 5 -->
+                <div class="food-card" data-category="bars" data-cuisine="italian" data-price="expensive">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1514936545043-b46e50aa0d5e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Bar">
+                        <div class="food-badge">Trending</div>
+                        <div class="food-rating">⭐ 4.4</div>
+                    </div>
+                    <div class="food-content">
+                        <h3>Vino Bar</h3>
+                        <p class="food-cuisine">Bar • Wine Bar</p>
+                        <p class="food-description">Extensive wine selection with gourmet tapas and cocktails</p>
+                        <div class="food-meta">
+                            <span class="food-distance">2.7 km away</span>
+                            <span class="food-price">$$$</span>
+                            <span class="food-time">Open now</span>
+                        </div>
+                        <div class="food-actions">
+                            <button class="btn btn-outline">View Menu</button>
+                            <button class="btn btn-primary">Reserve</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restaurant Card 6 -->
+                <div class="food-card" data-category="restaurants" data-cuisine="japanese" data-price="fine-dining">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1577192403747-5bf627c7a4a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Restaurant">
+                        <div class="food-rating">⭐ 4.9</div>
+                    </div>
+                    <div class="food-content">
+                        <h3>Sakura Sushi</h3>
+                        <p class="food-cuisine">Japanese • Sushi Bar</p>
+                        <p class="food-description">Premium sushi and Japanese delicacies in an elegant setting</p>
+                        <div class="food-meta">
+                            <span class="food-distance">5.2 km away</span>
+                            <span class="food-price">$$$$</span>
+                            <span class="food-time">45-60 min</span>
+                        </div>
+                        <div class="food-actions">
+                            <button class="btn btn-outline">View Menu</button>
+                            <button class="btn btn-primary">Book Table</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="load-more-container">
+                <button class="btn btn-outline" id="load-more-food">Load More Restaurants</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section id="offers" class="offers">
+        <div class="container">
+            <h2 class="section-title">Special Offers</h2>
+            <p class="section-subtitle">Exclusive Deals for Our Valued Guests</p>
+            
+            <div class="offers-grid">
+                <div class="offer-card featured">
+                    <div class="offer-badge">Limited Time</div>
+                    <div class="offer-content">
+                        <h3>Weekend Brunch Special</h3>
+                        <p>3-course brunch menu with complimentary mimosas</p>
+                        <div class="offer-price">
+                            <span class="original-price">$45</span>
+                            <span class="discounted-price">$35</span>
+                        </div>
+                        <div class="offer-timer" data-end="2024-12-31">
+                            <span>Ends in:</span>
+                            <div class="countdown">
+                                <span class="days">00</span>d
+                                <span class="hours">00</span>h
+                                <span class="minutes">00</span>m
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-badge">Popular</div>
+                    <div class="offer-content">
+                        <h3>Date Night Package</h3>
+                        <p>2 main courses + dessert + bottle of wine</p>
+                        <div class="offer-price">
+                            <span class="discounted-price">$89</span>
+                        </div>
+                        <button class="btn btn-primary">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="offer-card">
+                    <div class="offer-badge">New</div>
+                    <div class="offer-content">
+                        <h3>Wine Tasting Experience</h3>
+                        <p>5 premium wines + chef's pairing menu</p>
+                        <div class="offer-price">
+                            <span class="discounted-price">$65</span>
+                        </div>
+                        <button class="btn btn-primary">Reserve</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Bella Vista</h2>
+                    <p class="section-subtitle">A Culinary Journey Since 1985</p>
+                    <p>Welcome to Bella Vista, where culinary artistry meets warm hospitality. Our restaurant has been serving exceptional cuisine for over three decades, creating memorable dining experiences for our guests.</p>
+                    <p>Our talented chefs combine traditional techniques with innovative flavors, using only the finest locally-sourced ingredients. Every dish is crafted with passion and attention to detail.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="feature-icon">🍽️</i>
+                            <h3>Fine Dining</h3>
+                            <p>Elegant atmosphere and impeccable service</p>
+                        </div>
+                        <div class="feature">
+                            <i class="feature-icon">👨‍🍳</i>
+                            <h3>Expert Chefs</h3>
+                            <p>Culinary masters with years of experience</p>
+                        </div>
+                        <div class="feature">
+                            <i class="feature-icon">🌿</i>
+                            <h3>Fresh Ingredients</h3>
+                            <p>Locally sourced, seasonal produce</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Restaurant Interior">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <p class="section-subtitle">Discover Our Culinary Delights</p>
+            
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="appetizers">Appetizers</button>
+                <button class="filter-btn" data-filter="mains">Main Courses</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="beverages">Beverages</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Appetizers -->
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Bruschetta Classica</h3>
+                            <span class="price">$12</span>
+                        </div>
+                        <p>Toasted bread with fresh tomatoes, basil, and mozzarella</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Calamari Fritti</h3>
+                            <span class="price">$15</span>
+                        </div>
+                        <p>Crispy fried squid rings with marinara sauce</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Antipasto Board</h3>
+                            <span class="price">$18</span>
+                        </div>
+                        <p>Selection of cured meats, cheeses, and marinated vegetables</p>
+                    </div>
+                </div>
+
+                <!-- Main Courses -->
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-badge">Chef's Special</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Grilled Salmon</h3>
+                            <span class="price">$28</span>
+                        </div>
+                        <p>Atlantic salmon with lemon butter sauce and seasonal vegetables</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Filet Mignon</h3>
+                            <span class="price">$45</span>
+                        </div>
+                        <p>Tender beef fillet with red wine reduction and truffle mash</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-badge">Bestseller</div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Chicken Parmigiana</h3>
+                            <span class="price">$24</span>
+                        </div>
+                        <p>Breaded chicken breast with tomato sauce and melted mozzarella</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Lobster Ravioli</h3>
+                            <span class="price">$32</span>
+                        </div>
+                        <p>Homemade pasta filled with lobster in cream sauce</p>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Tiramisu</h3>
+                            <span class="price">$10</span>
+                        </div>
+                        <p>Classic Italian dessert with coffee-soaked ladyfingers</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Panna Cotta</h3>
+                            <span class="price">$9</span>
+                        </div>
+                        <p>Vanilla bean custard with berry compote</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Chocolate Soufflé</h3>
+                            <span class="price">$12</span>
+                        </div>
+                        <p>Warm chocolate soufflé with vanilla ice cream</p>
+                    </div>
+                </div>
+
+                <!-- Beverages -->
+                <div class="menu-item" data-category="beverages">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>House Wine</h3>
+                            <span class="price">$8</span>
+                        </div>
+                        <p>Selection of red and white wines by the glass</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="beverages">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Craft Cocktails</h3>
+                            <span class="price">$14</span>
+                        </div>
+                        <p>Signature cocktails prepared by our expert mixologists</p>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="beverages">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Fresh Juices</h3>
+                            <span class="price">$6</span>
+                        </div>
+                        <p>Locally sourced fresh fruit juices</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Gallery</h2>
+            <p class="section-subtitle">A Glimpse of Our Restaurant</p>
+            
+            <div class="gallery-slider">
+                <div class="gallery-container">
+                    <div class="gallery-slide active">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Dining Area">
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Fine Dining">
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Chef's Special">
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Restaurant Interior">
+                    </div>
+                </div>
+                <button class="gallery-prev" id="gallery-prev">‹</button>
+                <button class="gallery-next" id="gallery-next">›</button>
+                <div class="gallery-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                    <span class="dot" data-slide="3"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Guests Say</h2>
+            <p class="section-subtitle">Reviews from Our Valued Customers</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"Absolutely phenomenal dining experience! The food was exquisite, the service impeccable, and the atmosphere elegant. Bella Vista has become our special occasion destination."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/60?img=1" alt="Customer">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <p>Regular Customer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"The attention to detail and quality of ingredients is unmatched. Every dish is a work of art. The wine selection is exceptional and the staff is knowledgeable."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/60?img=2" alt="Customer">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <p>Food Critic</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"Celebrated our anniversary at Bella Vista and it was perfect! Romantic ambiance, incredible food, and the staff went above and beyond to make our evening special."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/60?img=3" alt="Customer">
+                        <div>
+                            <h4>Emily Rodriguez</h4>
+                            <p>Anniversary Celebration</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Make a Reservation</h2>
+            <p class="section-subtitle">Book Your Table Today</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="info-icon">📍</i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Gourmet Street<br>Culinary District, CD 12345</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="info-icon">📞</i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>(555) 123-4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="info-icon">📧</i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>reservations@bellavista.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="info-icon">🕐</i>
+                        <div>
+                            <h3>Hours</h3>
+                            <p>Monday - Friday: 5:00 PM - 11:00 PM<br>Saturday - Sunday: 12:00 PM - 11:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reservation-form">
+                    <form id="reservation-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="guests" name="guests" required>
+                                <option value="">Number of Guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7">7+ Guests</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Special Requests (Optional)" rows="4"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">Make Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Bella Vista</h3>
+                    <p>Experience the finest dining in an elegant atmosphere where culinary excellence meets warm hospitality.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>📍 123 Gourmet Street, Culinary District</li>
+                        <li>📞 (555) 123-4567</li>
+                        <li>📧 reservations@bellavista.com</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to receive special offers and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bella Vista Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
